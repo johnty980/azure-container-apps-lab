@@ -1,5 +1,7 @@
 # Azure Container Apps Deployment and Rollback Lab
 
+![Azure Container Apps Deployment and Rollback Lab](./Azure_Container_Apps_Preview.png)
+
 ![ Microsoft Azure ](https://img.shields.io/badge/Microsoft%20Azure-0078D4) ![ Containers ](https://img.shields.io/badge/Containers-2496ED) ![ NGINX ](https://img.shields.io/badge/NGINX-009639) ![ Rollback ](https://img.shields.io/badge/Rollback-5C2D91)
 
 ## Project Objectives
