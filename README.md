@@ -1,4 +1,28 @@
-# Azure Container Apps Lab
+# Azure Container Apps Deployment and Rollback Lab
+
+![ Microsoft Azure ](https://img.shields.io/badge/Microsoft%20Azure-0078D4) ![ Containers ](https://img.shields.io/badge/Containers-2496ED) ![ NGINX ](https://img.shields.io/badge/NGINX-009639) ![ Rollback ](https://img.shields.io/badge/Rollback-5C2D91)
+
+## Project Objectives
+
+I wanted to preview a new revision, switch production traffic to it, roll back to the original revision, and verify request handling and scale-to-zero behavior.
+
+## Architecture Diagram
+
+```mermaid
+flowchart LR
+    Browser -->|Main URL| Ingress[Container Apps ingress]
+    Browser -->|Preview URL| NGINX[NGINX revision]
+    Ingress -->|100% after rollback| Hello[Hello World revision]
+    Ingress -.->|0% after rollback| NGINX
+```
+
+## Related Azure projects
+
+- [Sydney and Victoria Azure Infrastructure Lab](https://github.com/johnty980/azure-sydney-victoria-branch-lab)
+- [Family Trip Budget on Azure](https://github.com/johnty980/azure-family-trip-budget)
+
+## Project Overview
+
 
 I built this lab to practise releasing a new version of an app in Azure. My goal was to test the new version first, give it the main application traffic when it was ready, and see how I could restore the original version if I needed to roll back.
 
